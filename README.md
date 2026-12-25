@@ -75,7 +75,7 @@ Multiple imputation allowed me to retain more observations while accounting for 
 Since diabetes prevalence is a proportion bounded between zero and one, the outcome variable was converted to a proportion and logit-transformed before fitting the regression models.
 
 $$
-\operatorname{logit}(p)=\ln\left(\frac{p}{1-p}\right)
+\text{logit}(p)=\ln\left(\frac{p}{1-p}\right)
 $$
 
 
@@ -83,12 +83,11 @@ The multiple linear regression model was specified as:
 
 $$
 \begin{aligned}
-\operatorname{logit}(p_i) &= \beta_0+\beta_1 PI_i+\beta_2 DS_i \\
+\text{logit}(p_i) &= \beta_0+\beta_1 PI_i+\beta_2 DS_i \\
 &+\beta_3 GDP_i+\beta_4 HE_i \\
 &+\beta_5 MA_i+\epsilon_i
 \end{aligned}
 $$
-
 
 where:
 
