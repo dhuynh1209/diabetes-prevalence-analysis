@@ -9,7 +9,7 @@ library(mice)
 library(patchwork)
 
 
-dt = read.csv("https://docs.google.com/spreadsheets/d/e/2PACX-1vQO6DpUlwNciTImyFa1Q0bdPgcTuhSAGlBzpB2KT2D8BEU7F7ex9Y3TWt1ZyYUZs4uuqpdmv82rY_Oc/pub?output=csv")
+dt = read.csv("data/rawdataset.csv")
 summary(dt)
 str(dt)
 dt$GDP = as.numeric(gsub(",", "",dt$GDP))
@@ -43,6 +43,14 @@ lDiabetesP = logit(dt$DiabetesP2024)
 fit = with(imp, lm(lDiabetesP~GDP + HealthEx + PIRate2022 + MAge2024 + DietScore))
 result = pool(fit)
 summary(result)
+
+sapply(fit$analyses, nobs)
+
+# Pooled R-squared
+pool.r.squared(fit)
+
+# Pooled adjusted R-squared
+pool.r.squared(fit, adjusted = TRUE)
 
 ####
 #first model assumption check
