@@ -3,7 +3,6 @@ Country,Country name,Categorical,Identifier
 Region,Geographic region,Categorical,Grouping variable
 DiabetesP2024,Diabetes prevalence among adults aged 20-79,Percentage,Outcome
 GDP,Nominal GDP per capita,USD,Covariate
-HealthEx,Healthcare expenditure,To be confirmed,Covariate
-PIRate2022,Physical inactivity rate,Percentage,Predictor
+HealthEx,Healthcare expenditure per capita,USD (verify currency basis),CovariatePIRate2022,Physical inactivity rate,Percentage,Predictor
 MAge2024,Median population age,Years,Covariate
 DietScore,Composite dietary consumption score,Unitless,Predictor
